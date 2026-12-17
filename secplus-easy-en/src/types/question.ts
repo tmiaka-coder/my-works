@@ -1,6 +1,7 @@
 export type ExamVersion = 'SY0-801' | 'SY0-701'
 export type SupportLevel = 'beginner' | 'intermediate' | 'exam'
 export type QuestionView = 'original' | 'structure' | 'translation'
+export type ContentReviewStatus = 'draft' | 'reviewed'
 
 export interface VocabularyItem {
   term: string
@@ -24,6 +25,9 @@ export interface AnswerOption {
 
 export interface PracticeQuestion {
   id: string
+  contentReviewStatus: ContentReviewStatus
+  versionAlignment: Partial<Record<ExamVersion, 'unverified' | 'verified'>>
+  versionAlignmentNote: string
   versions: ExamVersion[]
   domain: string
   domainJa: string
@@ -53,4 +57,16 @@ export interface SavedWord extends VocabularyItem {
   questionId: string
   example: string
   due: boolean
+}
+
+export interface MockExamRecord {
+  id: string
+  version: ExamVersion
+  minutes: number
+  dictionary: boolean
+  startedAt: string
+  finishedAt: string
+  answers: Record<string, AnswerOption['id']>
+  flags: string[]
+  durations: Record<string, number>
 }

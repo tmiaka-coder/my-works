@@ -1,6 +1,9 @@
 [
   {
     "id": "mfa-shared-password",
+    "contentReviewStatus": "draft",
+    "versionAlignment": { "SY0-801": "unverified", "SY0-701": "unverified" },
+    "versionAlignmentNote": "Original practice content. Confirm alignment against the official objective list before treating this as version-specific material.",
     "versions": ["SY0-801", "SY0-701"],
     "domain": "Security Operations",
     "domainJa": "セキュリティ運用",
@@ -71,6 +74,9 @@
   },
   {
     "id": "phishing-invoice",
+    "contentReviewStatus": "draft",
+    "versionAlignment": { "SY0-801": "unverified", "SY0-701": "unverified" },
+    "versionAlignmentNote": "Original practice content. Confirm alignment against the official objective list before treating this as version-specific material.",
     "versions": ["SY0-801", "SY0-701"],
     "domain": "Threats and Vulnerabilities",
     "domainJa": "脅威と脆弱性",
