@@ -38,10 +38,15 @@ jobs:
       - name: Validate and build
         run: npm run build
 
+      - name: Place app under its Pages subpath
+        run: |
+          mkdir -p ../pages/secplus-easy-en
+          cp -R dist/. ../pages/secplus-easy-en/
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3.0.1
         with:
-          path: secplus-easy-en/dist
+          path: pages
 
   deploy:
     environment:
